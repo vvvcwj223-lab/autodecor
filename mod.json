@@ -1,0 +1,20 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "myname.auto-decor",
+    "name": "Auto Decor",
+    "version": "v1.0.0",
+    "developer": "MyName",
+    "description": "Автодекор блоков в редакторе",
+    "dependencies": { "geode.node-ids": ">=v1.23.3" },
+    "settings": {
+        "top-id":     { "type": "int", "name": "ID декора сверху (первый)", "default": 18, "min": 1, "max": 5000 },
+        "top-count":  { "type": "int", "name": "Сколько ID подряд брать", "default": 4, "min": 1, "max": 20 },
+        "top-chance": { "type": "int", "name": "Шанс сверху, %", "default": 60, "min": 0, "max": 100 },
+        "top-offset": { "type": "int", "name": "Сдвиг верхнего по Y", "default": 0, "min": -60, "max": 60 },
+        "bottom-id":     { "type": "int", "name": "ID декора снизу", "default": 41, "min": 1, "max": 5000 },
+        "bottom-chance": { "type": "int", "name": "Шанс снизу, %", "default": 20, "min": 0, "max": 100 },
+        "bottom-offset": { "type": "int", "name": "Сдвиг нижнего по Y", "default": 0, "min": -60, "max": 60 },
+        "editor-layer":  { "type": "int", "name": "Слой редактора для декора", "default": 1, "min": 0, "max": 999 }
+    }
+}
